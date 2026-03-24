@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ampolu Tirumala Sri | Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Ampolu Tirumala Sri — Engineer. Explore projects, research, and skills.">
+    <meta name="keywords" content="Portfolio, Ampolu Tirumala Sri">
+    <meta name="author" content="Ampolu Tirumala Sri">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Particle Canvas Background -->
+    <canvas id="neural-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>Ampolu Tirumala Sri<span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-section="about">About Me</a></li>
+                <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+                <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+                <li><a href="#certificates" class="nav-link" data-section="certificates">Certificates</a></li>
+                <li><a href="#achievements" class="nav-link" data-section="achievements">Achievements</a></li>
+                <li><a href="#experience" class="nav-link" data-section="experience">Educational Journey</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">Contact Me</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Slide-in Panel -->
+    <div class="mobile-menu-overlay" id="mobile-overlay"></div>
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-header">
+            <span class="nav-logo"><span class="logo-bracket">&lt;</span>Ampolu Tirumala Sri<span
+                    class="logo-bracket">/&gt;</span></span>
+            <button class="mobile-close" id="mobile-close" aria-label="Close menu">
+                <i data-lucide="x"></i>
+            </button>
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="#home" class="mobile-nav-link">Home</a></li>
+            <li><a href="#about" class="mobile-nav-link">About Me</a></li>
+            <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+            <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+            <li><a href="#certificates" class="mobile-nav-link">Certificates</a></li>
+            <li><a href="#achievements" class="mobile-nav-link">Achievements</a></li>
+            <li><a href="#experience" class="mobile-nav-link">Educational Journey</a></li>
+            <li><a href="#contact" class="mobile-nav-link">Contact Me</a></li>
+        </ul>
+        <div class="mobile-menu-footer">
+            <div class="mobile-social">
+                <a href="https://github.com/tirumalasri13" target="_blank" rel="noopener"><i
+                        data-lucide="github"></i></a>
+                <a href="https://www.linkedin.com/in/hritikgbishnoi/" target="_blank" rel="noopener"><i
+                        data-lucide="linkedin"></i></a>
+                <a href="mailto:hritik.godara114@gmail.com"><i data-lucide="mail"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section id="home" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge animate-fade-up">
+                    <span class="badge-dot"></span>
+                    <span>Available for opportunities</span>
+                </div>
+                <h1 class="hero-title animate-fade-up delay-1">
+                    Hi, I'm <span class="gradient-text">Ampolu Tirumala Sri</span>
+                </h1>
+                <h2 class="hero-role animate-fade-up delay-2">
+                    AI / ML Engineer
+                </h2>
+                <p class="hero-tagline animate-fade-up delay-3">
+                    Building intelligent systems that bridge the gap between <span class="text-cyan">data</span> and
+                    <span class="text-purple">decisions</span>.
+                </p>
+                <div class="hero-cta animate-fade-up delay-4">
+                    <a href="#projects" class="btn btn-primary">
+                        <i data-lucide="layers"></i>
+                        View Projects
+                    </a>
+                    <a href="https://drive.google.com/file/d/1RyCNLO3SaLbFbSHhLjB2rlU8LDoeKk-B/view?usp=sharing"
+                        target="_blank" rel="noopener" class="btn btn-outline">
+                        <i data-lucide="external-link"></i>
+                        Download CV
+                    </a>
+                </div>
+                <div class="hero-stats animate-fade-up delay-5">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="3">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Projects</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="4">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Certifications</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="95">0</span><span class="stat-suffix">%</span>
+                        <span class="stat-label">Model Accuracy</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual animate-fade-up delay-2">
+                <div class="hero-image-container"
+                    style="display: flex; justify-content: center; align-items: center; width: 100%; height: 100%;">
+                    <img src="assets/profile.jpg" alt="Ampolu Tirumala Sri" class="profile-photo"
+                        style="border-radius: 50%; width: 320px; height: 320px; object-fit: cover; border: 4px solid var(--primary-color); box-shadow: 0 0 30px rgba(34, 211, 238, 0.3);">
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator animate-fade-up delay-5">
+            <div class="mouse">
+                <div class="mouse-wheel"></div>
+            </div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag"><i data-lucide="user"></i> About Me</span>
+                <h2 class="section-title">Turning Data Into <span class="gradient-text">Intelligence</span></h2>
+                <p class="section-subtitle">Passionate about building AI systems that solve real-world problems</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p>
+                        I'm <strong>Ampolu Tirumala Sri</strong>, a Computer Science undergraduate passionate about
+                        <span class="text-cyan">Artificial Intelligence</span>, <span class="text-purple">Machine
+                            Learning</span>, and Generative AI.
+                        I enjoy building intelligent solutions that bridge the gap between data and real-world impact.
+                    </p>
+                    <p>
+                        With hands-on experience in <strong>Generative AI tools, prompt engineering, and no-code AI
+                            platforms</strong>,
+                        I have earned multiple certifications that validate my technical expertise. I thrive at the
+                        intersection of innovation and engineering, always eager to learn and grow.
+                    </p>
+                    <p>
+                        My goal is to contribute to research and industry projects that leverage AI to create positive
+                        impact —
+                        whether it's automation, intelligent systems, or next-generation applications.
+                    </p>
+                </div>
+                <div class="about-visual reveal">
+                    <div class="about-card-stack">
+                        <div class="info-card">
+                            <div class="info-card-icon"><i data-lucide="graduation-cap"></i></div>
+                            <div>
+                                <h4>B.Tech CSE</h4>
+                                <p>Lovely Professional University</p>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-card-icon"><i data-lucide="brain-circuit"></i></div>
+                            <div>
+                                <h4>AI & GenAI</h4>
+                                <p>Specialized in Intelligent Systems</p>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-card-icon"><i data-lucide="code-2"></i></div>
+                            <div>
+                                <h4>Problem Solver</h4>
+                                <p>150+ LeetCode Problems Solved</p>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-card-icon"><i data-lucide="map-pin"></i></div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Phagwara, Punjab (LPU)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SKILLS SECTION ===== -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag"><i data-lucide="cpu"></i> Skills</span>
+                <h2 class="section-title">Technologies & <span class="gradient-text">Tools</span></h2>
+                <p class="section-subtitle">Technologies and tools I use to build intelligent solutions</p>
+            </div>
+            <div class="skills-grid">
+                <!-- Languages -->
+                <div class="skill-category reveal">
+                    <div class="skill-category-header">
+                        <i data-lucide="code"></i>
+                        <h3>Languages</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">C++</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90" style="width: 0%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Java</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85" style="width: 0%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Python</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90" style="width: 0%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Web Technologies -->
+                <div class="skill-category reveal">
+                    <div class="skill-category-header">
+                        <i data-lucide="layout"></i>
+                        <h3>Web Technologies</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">HTML & CSS</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress cyan" data-width="85" style="width: 0%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">JavaScript</span>
+                                <span class="skill-percent">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress cyan" data-width="80" style="width: 0%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Flask</span>
+                                <span class="skill-percent">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress cyan" data-width="75" style="width: 0%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools & Platforms -->
+                <div class="skill-category reveal">
+                    <div class="skill-category-header">
+                        <i data-lucide="wrench"></i>
+                        <h3>Tools & Platforms</h3>
+                    </div>
+                    <div class="skill-bubbles">
+                        <span class="skill-bubble"><i data-lucide="database"></i> MySQL</span>
+                        <span class="skill-bubble"><i data-lucide="code-2"></i> VS Code</span>
+                    </div>
+                </div>
+
+                <!-- AI/ML -->
+                <div class="skill-category reveal">
+                    <div class="skill-category-header">
+                        <i data-lucide="brain"></i>
+                        <h3>AI / ML</h3>
+                    </div>
+                    <div class="skill-bubbles">
+                        <span class="skill-bubble">NumPy</span>
+                        <span class="skill-bubble">Pandas</span>
+                        <span class="skill-bubble">Matplotlib</span>
+                        <span class="skill-bubble">Seaborn</span>
+                        <span class="skill-bubble">Scikit-learn</span>
+                        <span class="skill-bubble">TensorFlow</span>
+                        <span class="skill-bubble">Keras</span>
+                    </div>
+                </div>
+
+                <!-- Core Competencies -->
+                <div class="skill-category reveal">
+                    <div class="skill-category-header">
+                        <i data-lucide="target"></i>
+                        <h3>Core Competencies</h3>
+                    </div>
+                    <div class="domain-cards">
+                        <div class="domain-card">
+                            <div class="domain-icon"><i data-lucide="network"></i></div>
+                            <h4>DSA</h4>
+                            <p>Data Structures & Algorithms</p>
+                        </div>
+                        <div class="domain-card">
+                            <div class="domain-icon"><i data-lucide="blocks"></i></div>
+                            <h4>OOP</h4>
+                            <p>Object-Oriented Programming</p>
+                        </div>
+                        <div class="domain-card">
+                            <div class="domain-icon"><i data-lucide="cpu"></i></div>
+                            <h4>OS & DBMS</h4>
+                            <p>Operating Systems & Database Mgmt</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="skill-category reveal">
+                    <div class="skill-category-header">
+                        <i data-lucide="users"></i>
+                        <h3>Soft Skills</h3>
+                    </div>
+                    <div class="skill-bubbles">
+                        <span class="skill-bubble">Time Management</span>
+                        <span class="skill-bubble">Collaborative</span>
+                        <span class="skill-bubble">Adaptable</span>
+                        <span class="skill-bubble">Problem Solving</span>
+                        <span class="skill-bubble">Leadership</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS SECTION ===== -->
+    <section id="projects" class="section projects-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag"><i data-lucide="folder-open"></i> Projects</span>
+                <h2 class="section-title">Featured <span class="gradient-text">Work</span></h2>
+                <p class="section-subtitle">Real-world AI/ML projects showcasing problem-solving and technical depth</p>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1: AI Crop Disease Detection System -->
+                <div class="project-card featured reveal" onclick="window.open('https://github.com/tirumalasri13/ai-crop-disease-detection', '_blank')" style="cursor: pointer;">
+                    <div class="project-visual">
+                        <div class="project-preview ayurvision-preview">
+                            <div class="preview-graphic">
+                                <div class="confusion-matrix">
+                                    <div class="matrix-title">Detection Results</div>
+                                    <div class="matrix-grid">
+                                        <div class="matrix-cell high">94</div>
+                                        <div class="matrix-cell low">2</div>
+                                        <div class="matrix-cell low">1</div>
+                                        <div class="matrix-cell low">1</div>
+                                        <div class="matrix-cell high">95</div>
+                                        <div class="matrix-cell low">3</div>
+                                        <div class="matrix-cell low">0</div>
+                                        <div class="matrix-cell low">1</div>
+                                        <div class="matrix-cell high">93</div>
+                                    </div>
+                                </div>
+                                <div class="accuracy-badge">
+                                    <svg viewBox="0 0 120 120" class="accuracy-ring">
+                                        <circle cx="60" cy="60" r="52" stroke="#1E293B" stroke-width="8" fill="none" />
+                                        <circle cx="60" cy="60" r="52" stroke="url(#grad1)" stroke-width="8" fill="none"
+                                            stroke-dasharray="327" stroke-dashoffset="19.62" stroke-linecap="round"
+                                            transform="rotate(-90 60 60)" />
+                                        <defs>
+                                            <linearGradient id="grad1" x1="0%" y1="0%" x2="100%">
+                                                <stop offset="0%" style="stop-color:#3B82F6" />
+                                                <stop offset="100%" style="stop-color:#22D3EE" />
+                                            </linearGradient>
+                                        </defs>
+                                    </svg>
+                                    <span class="accuracy-text">94%</span>
+                                    <span class="accuracy-label">Accuracy</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-badge">🌿 AI/ML</div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">AI Crop Disease Detection System</h3>
+                        <ul class="project-description"
+                            style="list-style-type: disc; margin-left: 20px; text-align: left; color: var(--text-secondary); margin-bottom: 24px; line-height: 1.6;">
+                            <li>Developed an AI-powered system capable of identifying crop diseases using a CNN model
+                                with transfer learning.</li>
+                            <li>Implemented training using TensorFlow & Keras, deployed via Flask and a responsive
+                                HTML/CSS/JavaScript front end.</li>
+                            <li>Achieved 94% accuracy, providing fast and reliable predictions to farmers.</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">TensorFlow</span>
+                            <span class="tech-tag">Keras</span>
+                            <span class="tech-tag">CNN</span>
+                            <span class="tech-tag">Flask</span>
+                            <span class="tech-tag">HTML/CSS/JS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/tirumalasri13/ai-crop-disease-detection" target="_blank" rel="noopener"
+                                class="project-link">
+                                <i data-lucide="github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Email Spam Detection System -->
+                <div class="project-card reveal" onclick="window.open('https://github.com/tirumalasri13/email-spam-detection', '_blank')" style="cursor: pointer;">
+                    <div class="project-visual">
+                        <div class="project-preview data-preview">
+                            <div class="preview-graphic">
+                                <div class="data-flow-viz">
+                                    <div class="data-node node-1"></div>
+                                    <div class="data-node node-2"></div>
+                                    <div class="data-node node-3"></div>
+                                    <div class="data-node node-4"></div>
+                                    <div class="data-node node-5"></div>
+                                    <svg class="data-connections" viewBox="0 0 200 150">
+                                        <line x1="30" y1="30" x2="100" y2="75" stroke="#3B82F6" stroke-width="1"
+                                            opacity="0.5" />
+                                        <line x1="170" y1="20" x2="100" y2="75" stroke="#22D3EE" stroke-width="1"
+                                            opacity="0.5" />
+                                        <line x1="100" y1="75" x2="50" y2="130" stroke="#8B5CF6" stroke-width="1"
+                                            opacity="0.5" />
+                                        <line x1="100" y1="75" x2="160" y2="120" stroke="#3B82F6" stroke-width="1"
+                                            opacity="0.5" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-badge">📧 Machine Learning</div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Email Spam Detection System</h3>
+                        <ul class="project-description"
+                            style="list-style-type: disc; margin-left: 20px; text-align: left; color: var(--text-secondary); margin-bottom: 24px; line-height: 1.6;">
+                            <li>Developed a machine learning system to classify emails as spam or legitimate.</li>
+                            <li>Preprocessed email text using TF-IDF, built n-gram features, and trained an SVM
+                                classifier with tuning.</li>
+                            <li>Achieved 95% accuracy, ensuring reliable spam detection, reduced false positives, and
+                                improved email filtering efficiency.</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Scikit-Learn</span>
+                            <span class="tech-tag">SVM</span>
+                            <span class="tech-tag">TF-IDF</span>
+                            <span class="tech-tag">NLP</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/tirumalasri13/email-spam-detection" target="_blank" rel="noopener"
+                                class="project-link">
+                                <i data-lucide="github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Intelligent Chatbot -->
+                <div class="project-card reveal" onclick="window.open('https://github.com/tirumalasri13/intelligent-academic-chatbot', '_blank')" style="cursor: pointer;">
+                    <div class="project-visual">
+                        <div class="project-preview chat-preview"
+                            style="background: radial-gradient(circle at center, rgba(139, 92, 246, 0.05) 0%, transparent 70%);">
+                            <div class="preview-graphic">
+                                <div class="chatbot-viz"
+                                    style="display: flex; align-items: center; justify-content: center; height: 100%; width: 100%; gap: 15px; flex-direction: column;">
+                                    <div
+                                        style="background: rgba(139, 92, 246, 0.15); border: 1px solid rgba(139, 92, 246, 0.4); border-radius: 12px 12px 12px 0; padding: 12px; width: 70%; align-self: flex-start; margin-left: 20px;">
+                                        <div
+                                            style="width: 40px; height: 6px; background: rgba(139, 92, 246, 0.6); border-radius: 3px; margin-bottom: 8px;">
+                                        </div>
+                                        <div
+                                            style="width: 70px; height: 6px; background: rgba(139, 92, 246, 0.3); border-radius: 3px;">
+                                        </div>
+                                    </div>
+                                    <div
+                                        style="background: rgba(34, 211, 238, 0.15); border: 1px solid rgba(34, 211, 238, 0.4); border-radius: 12px 12px 0 12px; padding: 12px; width: 70%; align-self: flex-end; margin-right: 20px;">
+                                        <div
+                                            style="width: 50px; height: 6px; background: rgba(34, 211, 238, 0.6); border-radius: 3px; margin-bottom: 8px;">
+                                        </div>
+                                        <div
+                                            style="width: 30px; height: 6px; background: rgba(34, 211, 238, 0.3); border-radius: 3px;">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-badge">🤖 Deep Learning</div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Intelligent Chatbot for Academic Query Resolution</h3>
+                        <ul class="project-description"
+                            style="list-style-type: disc; margin-left: 20px; text-align: left; color: var(--text-secondary); margin-bottom: 24px; line-height: 1.6;">
+                            <li>Developed a deep learning–based chatbot utilizing transformer models (BERT/GPT) to
+                                resolve academic queries with high accuracy.</li>
+                            <li>Trained the model on curated academic datasets, performing preprocessing, tokenization,
+                                and fine-tuning for domain-specific intent detection.</li>
+                            <li>Implemented context-aware conversation handling with memory to provide meaningful and
+                                coherent multi-turn interactions.</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">TensorFlow/PyTorch</span>
+                            <span class="tech-tag">Transformers</span>
+                            <span class="tech-tag">NLP</span>
+                            <span class="tech-tag">Flask/Streamlit</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/tirumalasri13/intelligent-academic-chatbot" target="_blank" rel="noopener"
+                                class="project-link">
+                                <i data-lucide="github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CERTIFICATES SECTION ===== -->
+    <section id="certificates" class="section research-section" style="padding-bottom: 40px;">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag"><i data-lucide="award"></i> Certificates</span>
+                <h2 class="section-title">My <span class="gradient-text">Certifications</span></h2>
+                <p class="section-subtitle">Professional certifications validating my skills and expertise</p>
+            </div>
+            <div class="research-grid">
+                <div class="research-card reveal"
+                    onclick="window.open('https://drive.google.com/file/d/16j3ixxkgKU6-tjONRb2hYrJSICdHzG9J/view?usp=sharing', '_blank')"
+                    style="cursor: pointer;">
+                    <div class="research-icon"><i data-lucide="file-text"></i></div>
+                    <div class="research-content">
+                        <span class="research-type">Certification</span>
+                        <h3>Build Generative AI Apps and Solutions with No-Code Tools</h3>
+                        <p class="research-meta">
+                            <span><i data-lucide="award"></i> Completed</span>
+                        </p>
+                        <p class="research-desc">Proficiency in building Generative AI apps using industry-standard
+                            no-code platforms.</p>
+                        <div class="research-links">
+                            <span class="research-link"
+                                style="color: var(--primary-color); display: flex; align-items: center; gap: 0.5rem;"><i
+                                    data-lucide="external-link"></i> View Certificate</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="research-card reveal"
+                    onclick="window.open('https://drive.google.com/file/d/1aNcern9BJkVBMt1s4weHHahOnyTXn3PA/view?usp=sharing', '_blank')"
+                    style="cursor: pointer;">
+                    <div class="research-icon"><i data-lucide="file-text"></i></div>
+                    <div class="research-content">
+                        <span class="research-type">Certification</span>
+                        <h3>Master Generative AI &amp; Generative AI Tools (ChatGPT &amp; more)</h3>
+                        <p class="research-meta">
+                            <span><i data-lucide="award"></i> Completed</span>
+                        </p>
+                        <p class="research-desc">Mastery of Generative AI concepts and practical application of tools
+                            like ChatGPT.</p>
+                        <div class="research-links">
+                            <span class="research-link"
+                                style="color: var(--primary-color); display: flex; align-items: center; gap: 0.5rem;"><i
+                                    data-lucide="external-link"></i> View Certificate</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="research-card reveal"
+                    onclick="window.open('https://drive.google.com/file/d/1mTmqsR5zlh9mSy3hLIWSjJh3i8Kzwq5A/view?usp=sharing', '_blank')"
+                    style="cursor: pointer;">
+                    <div class="research-icon"><i data-lucide="file-text"></i></div>
+                    <div class="research-content">
+                        <span class="research-type">Certification</span>
+                        <h3>Computational Theory: Language Principle &amp; Finite Automata Theory</h3>
+                        <p class="research-meta">
+                            <span><i data-lucide="award"></i> Completed</span>
+                        </p>
+                        <p class="research-desc">Core foundations of computation, formal languages, and automata theory.
+                        </p>
+                        <div class="research-links">
+                            <span class="research-link"
+                                style="color: var(--primary-color); display: flex; align-items: center; gap: 0.5rem;"><i
+                                    data-lucide="external-link"></i> View Certificate</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="research-card reveal"
+                    onclick="window.open('https://drive.google.com/file/d/1EL46ztQcsTbAT097vKsr5yHKGmPFB46n/view?usp=sharing', '_blank')"
+                    style="cursor: pointer;">
+                    <div class="research-icon"><i data-lucide="file-text"></i></div>
+                    <div class="research-content">
+                        <span class="research-type">Certification</span>
+                        <h3>ChatGPT-4 Prompt Engineering: ChatGPT, Generative AI &amp; LLM</h3>
+                        <p class="research-meta">
+                            <span><i data-lucide="award"></i> Completed</span>
+                        </p>
+                        <p class="research-desc">Advanced prompt engineering for ChatGPT-4, Large Language Models, and
+                            GenAI workflows.</p>
+                        <div class="research-links">
+                            <span class="research-link"
+                                style="color: var(--primary-color); display: flex; align-items: center; gap: 0.5rem;"><i
+                                    data-lucide="external-link"></i> View Certificate</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ACHIEVEMENTS SECTION ===== -->
+    <section id="achievements" class="section research-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag"><i data-lucide="star"></i> Achievements</span>
+                <h2 class="section-title">My <span class="gradient-text">Achievements</span></h2>
+                <p class="section-subtitle">Exploring the frontiers of AI through research and certifications</p>
+            </div>
+            <div class="research-grid">
+
+                <!-- Achievement: LeetCode -->
+                <div class="research-card reveal">
+                    <div class="research-icon"><i data-lucide="code-2"></i></div>
+                    <div class="research-content">
+                        <span class="research-type">Problem Solving</span>
+                        <h3>Solved 150+ LeetCode problems</h3>
+                        <p class="research-meta">
+                            <span><i data-lucide="target"></i> LeetCode</span>
+                        </p>
+                        <p class="research-desc">Strengthening skills in data structures, algorithms, and
+                            problem-solving through consistent practice and logical reasoning.</p>
+                    </div>
+                </div>
+
+                <!-- Achievement: Hackathon -->
+                <div class="research-card reveal">
+                    <div class="research-icon"><i data-lucide="terminal"></i></div>
+                    <div class="research-content">
+                        <span class="research-type">Hackathon</span>
+                        <h3>Code-A-Haunt Hackathon</h3>
+                        <p class="research-meta">
+                            <span><i data-lucide="users"></i> Team Development</span>
+                        </p>
+                        <p class="research-desc">Participated in the Code-A-Haunt Hackathon, contributing to team-based
+                            problem-solving and development.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EDUCATIONAL JOURNEY SECTION ===== -->
+    <section id="experience" class="section experience-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag"><i data-lucide="graduation-cap"></i> Journey</span>
+                <h2 class="section-title">Educational <span class="gradient-text">Journey</span></h2>
+                <p class="section-subtitle">My professional and academic milestones</p>
+            </div>
+            <div class="timeline">
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item reveal" data-side="left">
+                    <div class="timeline-dot">
+                        <i data-lucide="graduation-cap"></i>
+                    </div>
+                    <div class="timeline-card">
+                        <span class="timeline-date">Aug 2023 – Present</span>
+                        <h3>B.Tech — Computer Science (AI & ML)</h3>
+                        <h4>Lovely Professional University, Phagwara, Punjab</h4>
+                        <p>Pursuing Bachelor of Technology in Computer Science with a focus on Artificial Intelligence
+                            and Machine Learning. Current CGPA: 7.00</p>
+                        <div class="timeline-tags">
+                            <span>AI/ML</span><span>DSA</span><span>Research</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item reveal" data-side="right">
+                    <div class="timeline-dot school">
+                        <i data-lucide="school"></i>
+                    </div>
+                    <div class="timeline-card">
+                        <span class="timeline-date">Jun 2021 – Mar 2023</span>
+                        <h3>Intermediate (MPC)</h3>
+                        <h4>Narayana Junior College, Hyderabad, Telangana</h4>
+                        <p>Completed higher secondary education in Mathematics, Physics, and Chemistry. Secured 95.8%.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 3 -->
+                <div class="timeline-item reveal" data-side="left">
+                    <div class="timeline-dot school">
+                        <i data-lucide="school"></i>
+                    </div>
+                    <div class="timeline-card">
+                        <span class="timeline-date">Jun 2020 – Mar 2021</span>
+                        <h3>Secondary Education</h3>
+                        <h4>Bhashyam High School, Hyderabad, Telangana</h4>
+                        <p>Completed matriculation with a strong academic foundation. Secured a CGPA of 10.00.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag"><i data-lucide="send"></i> Contact</span>
+                <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+                <p class="section-subtitle">Have a project in mind or want to collaborate? Let's talk!</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <div class="contact-card" onclick="window.open('mailto:ampolutirumala@gmail.com', '_self')"
+                        style="cursor: pointer;">
+                        <i data-lucide="mail"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:ampolutirumala@gmail.com">ampolutirumala@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-card" onclick="window.open('tel:+916300837025', '_self')"
+                        style="cursor: pointer;">
+                        <i data-lucide="phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <a href="tel:+916300837025">+91 6300837025</a>
+                        </div>
+                    </div>
+                    <div class="contact-card"
+                        onclick="window.open('https://www.linkedin.com/in/ampolu-tirumala-sri/', '_blank')"
+                        style="cursor: pointer;">
+                        <i data-lucide="linkedin"></i>
+                        <div>
+                            <h4>LinkedIn</h4>
+                            <a href="https://www.linkedin.com/in/ampolu-tirumala-sri/" target="_blank"
+                                rel="noopener">linkedin.com/in/ampolu-tirumala-sri</a>
+                        </div>
+                    </div>
+                    <div class="contact-card" onclick="window.open('https://github.com/tirumalasri13', '_blank')"
+                        style="cursor: pointer;">
+                        <i data-lucide="github"></i>
+                        <div>
+                            <h4>GitHub</h4>
+                            <a href="https://github.com/tirumalasri13" target="_blank"
+                                rel="noopener">github.com/tirumalasri13</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper reveal">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your name" required>
+                            <span class="form-error" id="name-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                            <span class="form-error" id="email-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="What's this about?" required>
+                            <span class="form-error" id="subject-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Your message..."
+                                required></textarea>
+                            <span class="form-error" id="message-error"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <i data-lucide="send"></i>
+                            Send Message
+                        </button>
+                        <div class="form-success" id="form-success">
+                            <i data-lucide="check-circle"></i>
+                            <span>Message sent successfully! I'll get back to you soon.</span>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>Ampolu Tirumala Sri<span class="logo-bracket">/&gt;</span>
+                    <p>Building the future with AI, one step at a time.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About Me</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#certificates">Certificates</a>
+                    <a href="#contact">Contact Me</a>
+                </div>
+                <div class="footer-social">
+                    <a href="https://github.com/tirumalasri13" target="_blank" rel="noopener" aria-label="GitHub"><i
+                            data-lucide="github"></i></a>
+                    <a href="https://www.linkedin.com/in/ampolu-tirumala-sri/" target="_blank" rel="noopener"
+                        aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                    <a href="mailto:ampolutirumala@gmail.com" aria-label="Email"><i data-lucide="mail"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Ampolu Tirumala Sri. Designed with <span class="text-cyan">♥</span>.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
